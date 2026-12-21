@@ -1,0 +1,6 @@
+roll_number,name,period_start,period_end,school_days,present_days,absent_days,attendance_percentage,threshold_percentage,exam_status
+S001,Asha Rao,2026-06-01,2027-03-31,200,185,15,92.50,75,Eligible
+S002,Daniel Lee,2026-06-01,2027-03-31,200,164,36,82.00,75,Eligible
+S003,Maya Patel,2026-06-01,2027-03-31,200,150,50,75.00,75,Eligible
+S004,Nina Fernandes,2026-06-01,2027-03-31,200,144,56,72.00,75,Not eligible
+S005,Omar Ali,2026-06-01,2027-03-31,200,123,77,61.50,75,Not eligible
